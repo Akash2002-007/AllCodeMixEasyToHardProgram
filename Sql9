@@ -1,0 +1,11 @@
+SQL> select*from emp where ename like 'A%';
+
+     EMPNO ENAME      JOB              MGR HIREDATE         SAL       COMM
+---------- ---------- --------- ---------- --------- ---------- ----------
+    DEPTNO
+----------
+      7499 ALLEN      SALESMAN        7698 20-FEB-81     2323.2        300
+        30
+
+      7876 ADAMS      CLERK           7788 12-JAN-83      89000        900
+        20
