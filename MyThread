@@ -1,0 +1,18 @@
+package com.nit.it;
+
+class Main  extends Thread{
+		    public  void run() {
+		        System.out.println("Try clicking the Run button. Thread is running");
+		    }
+		}
+
+		class MyThread{
+		    public static void main(String[] args){
+		          Main m=new Main();
+		                m.start();
+		        System.out.println(m);
+		    }
+		
+	
+
+}
