@@ -1,0 +1,29 @@
+SQL> select max(sal) from emp;
+
+  MAX(SAL)
+----------
+     89000
+
+SQL> select min(sal) , avg(sal),sum(sal) from emp;
+
+  MIN(SAL)   AVG(SAL)   SUM(SAL)
+---------- ---------- ----------
+    1379.4 34334.3014  480680.22
+
+SQL> select max(sal) from emp where sal<(select max(sal) from emp);
+
+  MAX(SAL)
+----------
+      8712
+
+SQL> select sal from(select sal,dense_rank()over(order by sal desc)r from emp) where r=2;
+
+       SAL
+----------
+      8712
+
+SQL> select sal,count(*) from emp group by sal having count(*)>1;
+
+       SAL   COUNT(*)
+---------- ----------
+     89000          5
