@@ -1,0 +1,21 @@
+SQL> select count(*),max(sal) ,min(sal) ,avg(sal),sum(sal) from emp;
+
+  COUNT(*)   MAX(SAL)   MIN(SAL)   AVG(SAL)   SUM(SAL)
+---------- ---------- ---------- ---------- ----------
+        14       9090     1379.4 5795.01571   81130.22
+
+SQL> select deptno,count(*) from emp group by deptno;
+
+    DEPTNO   COUNT(*)
+---------- ----------
+        20          5
+        30          6
+        10          3
+
+SQL> select avg(sal) from emp group by deptno;
+
+  AVG(SAL)
+----------
+      9090
+3263.40667
+5366.59333
