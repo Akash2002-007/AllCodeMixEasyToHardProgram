@@ -1,0 +1,25 @@
+SQL> select*from emp order by sal fetch first 5 rows only;
+
+     EMPNO ENAME      JOB              MGR HIREDATE         SAL       COMM
+---------- ---------- --------- ---------- --------- ---------- ----------
+    DEPTNO
+----------
+      7900 JAMES      CLERK           7698 03-DEC-81     1379.4        900
+        30
+
+      7654 MARTIN     SALESMAN        7698 28-SEP-81       1815       1400
+        30
+
+      7844 TURNER     SALESMAN        7698 08-SEP-81       2178        900
+        30
+
+
+     EMPNO ENAME      JOB              MGR HIREDATE         SAL       COMM
+---------- ---------- --------- ---------- --------- ---------- ----------
+    DEPTNO
+----------
+      7499 ALLEN      SALESMAN        7698 20-FEB-81     2323.2        300
+        30
+
+      7698 BLAKE      MANAGER         7839 01-MAY-81    4965.84        900
+        30
