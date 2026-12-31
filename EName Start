@@ -1,0 +1,61 @@
+
+SQL> select*from emp where ename like 'A%';
+
+     EMPNO ENAME      JOB              MGR HIREDATE         SAL       COMM
+---------- ---------- --------- ---------- --------- ---------- ----------
+    DEPTNO
+----------
+      7499 ALLEN      SALESMAN        7698 20-FEB-81     2323.2        300
+        30
+
+      7876 ADAMS      CLERK           7788 12-JAN-83       9090        900
+        20
+
+
+SQL> select*from emp where sal>(select avg(Sal) from emp);
+
+     EMPNO ENAME      JOB              MGR HIREDATE         SAL       COMM
+---------- ---------- --------- ---------- --------- ---------- ----------
+    DEPTNO
+----------
+      7369 SMITH      MANAGER         7902 17-DEC-80       9090        900
+        20
+
+      7521 WARD       SALESMAN        7698 22-FEB-81       6919        500
+        30
+
+      7566 JONES      MANAGER         7839 02-APR-81       9090        900
+        20
+
+
+     EMPNO ENAME      JOB              MGR HIREDATE         SAL       COMM
+---------- ---------- --------- ---------- --------- ---------- ----------
+    DEPTNO
+----------
+      7782 CLARK      MANAGER         7839 09-JUN-81       9000        900
+        10
+
+      7788 SCOTT      ANALYST         7566 09-DEC-82       9090        900
+        20
+
+      7839 KING       PRESIDENT            17-NOV-81       9000        900
+        10
+
+
+     EMPNO ENAME      JOB              MGR HIREDATE         SAL       COMM
+---------- ---------- --------- ---------- --------- ---------- ----------
+    DEPTNO
+----------
+      7876 ADAMS      CLERK           7788 12-JAN-83       9090        900
+        20
+
+      7902 FORD       ANALYST         7566 03-DEC-81       9090        900
+        20
+
+      7934 MILLER     CLERK           7782 23-JAN-82       9000        900
+        10
+
+
+9 rows selected.
+
+SQL>
